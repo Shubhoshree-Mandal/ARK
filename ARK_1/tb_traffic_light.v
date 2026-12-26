@@ -14,7 +14,7 @@ module tb_traffic_light;
         .side  (side)
     );
 
-    // Generating a 10 ns time period clock
+    // Generating a 10 ns time period clock:
     initial clk = 0;
     always #5 clk = ~clk;
 
